@@ -21,3 +21,8 @@ text="Kerim is soo smart and cool and has a lot of aura and is very sigma"
 # Speak the text
 engine.say(text)
 engine.runAndWait()
+
+if "__name__" == "__main__":
+    # Speak the text
+    engine.say(text)
+    engine.runAndWait()
