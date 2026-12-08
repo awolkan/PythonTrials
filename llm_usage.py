@@ -4,7 +4,8 @@ from azure.ai.inference.models import SystemMessage, UserMessage
 from azure.core.credentials import AzureKeyCredential
 
 endpoint = "https://models.github.ai/inference"
-model = "openai/gpt-4.1"
+# model = "openai/gpt-4.1"
+model = "openai/gpt-6"
 token = os.environ["GITHUB_TOKEN"]
 
 client = ChatCompletionsClient(
